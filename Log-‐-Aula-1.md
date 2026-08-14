@@ -4,3 +4,4 @@ Dia 14/08
 a integração entre VSCode,GitHub e CoPilot ainda não foi feita totalmente 
 - Criamos uma chave API para o Gemma
 - Enfrentamos problemas com depêndencias do Python não instaladas 
+- Ainda em aula não conseguimos fazer totalmente o baseline, teremos de completar fora de aula
