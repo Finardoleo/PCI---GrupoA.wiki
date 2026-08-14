@@ -1,1 +1,2 @@
-Welcome to the PCI---Baseline wiki!
+Dia 14/08
+- Começamos criando o repositório do grupo no Git
