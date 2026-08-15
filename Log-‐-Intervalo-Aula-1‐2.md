@@ -7,3 +7,4 @@
 - Depois de pedir para o Gemini Pro corrigir a estrutura da função da requisição da API, ele encontrou, finalmente, o nome correto da API. Finalmente a conexão com a API foi estabelecida, mas ainda houve erros.
 - Após a conexão ser feita, rodar o programa ainda estava retornando uma saída incorreta - o "Reasoning" não estava bem definido, e o output do grid da task era incorreto.
 - Mesmo realizando inúmeras tentativas de correção, até mesmo pedindo ajuda para o Gemini Pro (para arrumar o código), ainda não foi possível de chegar em uma solução - a IA continua entregando outputs incorretos para as tasks.
+- Enfim, pedi para que o Gemini Pro refizesse o código (com base no que já existia - então começar do 0 talvez ainda seja uma boa opção), e ele fez uma nova versão, inclusive gerando mais de um grid e pegando a saída de maior consenso, e ainda assim o output gerado estava incorreto.
