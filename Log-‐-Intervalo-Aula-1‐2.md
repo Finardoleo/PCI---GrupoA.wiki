@@ -8,3 +8,4 @@
 - Após a conexão ser feita, rodar o programa ainda estava retornando uma saída incorreta - o "Reasoning" não estava bem definido, e o output do grid da task era incorreto.
 - Mesmo realizando inúmeras tentativas de correção, até mesmo pedindo ajuda para o Gemini Pro (para arrumar o código), ainda não foi possível de chegar em uma solução - a IA continua entregando outputs incorretos para as tasks.
 - Enfim, pedi para que o Gemini Pro refizesse o código (com base no que já existia - então começar do 0 talvez ainda seja uma boa opção), e ele fez uma nova versão, inclusive gerando mais de um grid e pegando a saída de maior consenso, e ainda assim o output gerado estava incorreto.
+ - Eu tenho a teoria de que o Gemma 4 31B (LLM sendo usada como solver) só não seja bom o suficiente para resolver os problemas, e que o CODEX do professor em aula seja apenas mais capaz de criar código bem estruturado do que o GPT-5 mini.
