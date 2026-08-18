@@ -28,4 +28,7 @@
 > For a tie, just choose the first one. Next, I want you to create the README for the project, also containing the two steps for the commands you just told me, and put in the README file how to download the requirements (and the step by step that someone need to do in their machine, like filling the .env - you can also create a .envexample)
 - Depois de bastante tempo, mesmo recomeçando completamente, o Gemini Pro ainda teve extrema dificuldade de fazer a conexão com a API funcionar.
 - Após mais tempo ainda, percebi que aparentemente a API que eu estava usando era quem não estava mais funcionando - ao criar uma nova o problema foi arrumado.
-- O programa parece ter exatamente o mesmo problema do anterior - a parte do reasoning parece estar funcionando corretamente, mas o código ainda não está conseguindo corrigir automaticamente (dá erro no parsing do JSON).
+- O programa parecia ter exatamente o mesmo problema do anterior - a parte do reasoning estava funcionando corretamente, mas o código ainda não estava conseguindo corrigir automaticamente (dava erro no parsing do JSON).
+- Então, o Gemini fez algumas mudanças e novas correções. Ao rodar o "novo" código, ele finalmente deu certo, retornando o grid correto, o status "True" e editando a planilha.
+- Ainda é necessário fazer algumas leves correções na escrita à planilha, já que ele só está escrevendo o status, esquecendo de escrever o reasoning e o modelo a qual pertence aquela coluna, mas finalmente uma das execuções deu certo.
+- Por hoje vou parar, mas amanhã pretendo corrigir essa questão.
