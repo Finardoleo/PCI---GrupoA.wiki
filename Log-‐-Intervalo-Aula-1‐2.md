@@ -28,3 +28,4 @@
 > For a tie, just choose the first one. Next, I want you to create the README for the project, also containing the two steps for the commands you just told me, and put in the README file how to download the requirements (and the step by step that someone need to do in their machine, like filling the .env - you can also create a .envexample)
 - Depois de bastante tempo, mesmo recomeçando completamente, o Gemini Pro ainda teve extrema dificuldade de fazer a conexão com a API funcionar.
 - Após mais tempo ainda, percebi que aparentemente a API que eu estava usando era quem não estava mais funcionando - ao criar uma nova o problema foi arrumado.
+- O programa parece ter exatamente o mesmo problema do anterior - a parte do reasoning parece estar funcionando corretamente, mas o código ainda não está conseguindo corrigir automaticamente (dá erro no parsing do JSON).
