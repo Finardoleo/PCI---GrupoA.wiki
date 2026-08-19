@@ -41,3 +41,4 @@
 - A ideia de usar o Gemini Pro para avaliar e corrigir os dados funcionou, e ele ainda deu um resumo por trás do reasoning que o modelo usou. O problema agora em si vira que o modelo está gastando tokens demais girando em torno da resposta, mas nunca dando uma resposta de fato - ele fica checando e checando as mesmas coisas. Uma tentativa agora vai ser a de aumentar os tokens, mas ainda há de se testar outros casos com as novas mudanças.
 - Mesmo assim, parece que deu exatamente o mesmo problema. Felizmente, agora a "única"/principal barreira está sendo justamente a capacidade do modelo/uso de tokens máximos, então o código e a ideia de pedir para o Gemini Pro avaliar os dados funcionam, ao menos.
 - Por aqui precisei parar, mas acho que o próximo passo é começar a testar aumentar o número de tokens e/ou iniciar os testes com os outros modelos.
+- Felizmente, como um último teste, parece que ter aumentado os tokens máximos ajudou consideravelmente.
