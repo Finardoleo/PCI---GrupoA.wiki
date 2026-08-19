@@ -36,3 +36,5 @@
 # Dia 18/08
 ## Gabriel
 - Seguindo de onde parei, corrigi outros pequenos problemas que ainda estavam acontecendo, adicionei uma flag pra poder "desabilitar" a votação tripla (para acelerar o debugging) e comecei a tentar rodar em batches, pra ver se tudo funcionava de acordo.
+- Mesmo assim, o maior problema continuou sendo verificar se a resposta estava correta - o modelo simplesmente, por nada no mundo, gera uma saída padronizada e formatada, independentemente de quantas vezes ou como eu pedisse isso.
+- Depois de rodar vários e vários testes e perceber que em, basicamente, todos eles o modelo acertava no reasoning E no grid final, mas o código não conseguia conferir/validar a resposta, pela falta de padronização, decidi que a melhor opção seja só guardar a mensagem crua da IA mesmo, e não se ela acertou ou não. Imagino que, depois, podemos enviar os dados para um modelo dedicado para isso, como o próprio Gemini Pro, para analisar os dados e tirar conclusões.
