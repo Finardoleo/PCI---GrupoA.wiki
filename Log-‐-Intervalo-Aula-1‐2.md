@@ -42,3 +42,7 @@
 - Mesmo assim, parece que deu exatamente o mesmo problema. Felizmente, agora a "única"/principal barreira está sendo justamente a capacidade do modelo/uso de tokens máximos, então o código e a ideia de pedir para o Gemini Pro avaliar os dados funcionam, ao menos.
 - Por aqui precisei parar, mas acho que o próximo passo é começar a testar aumentar o número de tokens e/ou iniciar os testes com os outros modelos.
 - Felizmente, como um último teste, parece que ter aumentado os tokens máximos ajudou consideravelmente.
+
+# Dia 19/08
+## Gabriel
+- Rodei mais um batch de testes no lab, os quais servirão para compararmos entre os resultados dos modelos.
