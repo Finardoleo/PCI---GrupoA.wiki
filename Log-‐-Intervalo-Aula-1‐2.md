@@ -32,3 +32,7 @@
 - Então, o Gemini fez algumas mudanças e novas correções. Ao rodar o "novo" código, ele finalmente deu certo, retornando o grid correto, o status "True" e editando a planilha.
 - Ainda é necessário fazer algumas leves correções na escrita à planilha, já que ele só está escrevendo o status, esquecendo de escrever o reasoning e o modelo a qual pertence aquela coluna, mas finalmente uma das execuções deu certo.
 - Por hoje vou parar, mas amanhã pretendo corrigir essa questão.
+
+# Dia 18/08
+## Gabriel
+- Seguindo de onde parei, corrigi outros pequenos problemas que ainda estavam acontecendo, adicionei uma flag pra poder "desabilitar" a votação tripla (para acelerar o debugging) e comecei a tentar rodar em batches, pra ver se tudo funcionava de acordo.
