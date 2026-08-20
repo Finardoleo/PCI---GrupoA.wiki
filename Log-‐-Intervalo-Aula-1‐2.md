@@ -57,3 +57,7 @@
 - Problema resolvido .
 - Verificar agora para testes em batch.
 - Modo batch parece funcional.
+
+# Dia 20/08
+## Gabriel
+- Rodei o segundo batch de testes no lab, agora para o modelo "gemma-4-26b-a4b-it". Acredito que o próximo modelo que formos usar tenha que, talvez, ser um relativamente melhor que o do baseline, mas podemos limitar os tokens para compensar.
