@@ -47,6 +47,7 @@
 ## Gabriel
 - Rodei mais um batch de testes no lab, os quais servirão para compararmos entre os resultados dos modelos.
 - Como havia esquecido de colocar um tracking de tempo (que fazia parte do nosso objetivo), esses testes, no fim, terão de ser refeitos.
+- Depois da nova adição do timer pelo Leo, coloquei para o código gravar o dado na planilha final e, depois, rodei alguns dos testes pro primeiro modelo.
 
 # Dia 19/08 II
 - Implementação de tracking de time da LLM em task singular, nenhum problema, resolução com um prompt.
