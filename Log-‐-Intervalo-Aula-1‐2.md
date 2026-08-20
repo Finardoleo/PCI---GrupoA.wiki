@@ -46,3 +46,12 @@
 # Dia 19/08
 ## Gabriel
 - Rodei mais um batch de testes no lab, os quais servirão para compararmos entre os resultados dos modelos.
+
+# Dia 19/08 II
+- Implementação de tracking the time da LLM em task singular, nenhum problema, resolução com um prompt
+- Tentativa de implementação de precisão (taxa de acertos da LLM) em task singular, implementação problemática, debbugs junto ao copilot, após muitas tentativas não houve sucesso, precisão é dada em 0.0% o que não corresponde aos dados
+- Aparente causa dos problemas: LLMs não dando output correto no estágio 2
+- Aparentemente o parser capta a grid de input menor de 2x2 ao inves da grid de output 6x6
+- Problema resolvido 
+- Verificar agora para testes em batch
+- Modo batch parece funcional
