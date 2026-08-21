@@ -4,3 +4,4 @@ Essa Wiki atua como um diário de logs do progresso e feitos de cada participant
 # Membros
 * Gabriel Pieruccini Knopp - 00594975
 * Leonardo
+* Luis
