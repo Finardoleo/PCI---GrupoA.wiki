@@ -61,9 +61,12 @@
 # Dia 20/08
 ## Gabriel
 - Rodei o segundo batch de testes no lab, agora para o modelo "gemma-4-26b-a4b-it". Acredito que o próximo modelo que formos usar tenha que, talvez, ser um relativamente melhor que o do baseline, mas podemos limitar os tokens para compensar.
+- Chegando em casa, rodei o terceiro e quarto batches de testes e mandei para o Gemini Pro analisar a planilha e retornar uma com apenas as tasks, os modelos, "Incorreto"/"Correto" e um resumo da comparação dos reasonings para determinada task.
+- Por fim, pedi para o Gemini me gerar um código que pudesse criar um gráfico com os dados que eu passei e salvei a imagem no repositório.
+- Com os resultados dos testes, a análise e correção deles por parte do Gemini Pro e o gráfico, acredito termos dados o suficiente para trazermos para a aula de amanhã.
 
 # Dia 20/08 II
-- Diversos testes usados para testar de forma extensiva os mecânismos de validação de resposta
-- Resultados inconclusivos
-- LLMs insistem em não prover suas respostas de forma formatada
-- Até o momento não existe meio de codificar um parser capaz de ler com exatidão as respostas
+- Diversos testes usados para testar de forma extensiva os mecanismos de validação de resposta.
+- Resultados inconclusivos.
+- LLMs insistem em não prover suas respostas de forma formatada.
+- Até o momento não existe meio de codificar um parser capaz de ler com exatidão as respostas.
