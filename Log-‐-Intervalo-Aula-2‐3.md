@@ -7,3 +7,4 @@
   - Modo de execução para todas as tasks disponíveis no data folder, garantindo atomicidade e a não reexecução de tasks já preenchidas;
   - Modo de execução de apenas tasks incorretas e/ou com dados insuficientes (para casos em que tenha dado algum erro durante a comunicação da API).
 - Mais tarde, ainda com o Antigravity e seguindo uma lógica parecida com a dos vencedores do ARC-Prize para geração de novos problemas (usando transformações em 2D) foi desenvolvida uma função capaz de gerar novas tasks (cuja funcionalidade está descrita no README).
+- Ainda é necessária a realização de mais testes sobre esses novos códigos gerados, mas, no momento, parecem estar de acordo. 
