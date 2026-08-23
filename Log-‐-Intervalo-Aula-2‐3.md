@@ -1,4 +1,4 @@
-# Dia 21/08
+# Dia 22/08
 - Chegando em casa, utilizando o Antigravity, foi possível realizar um número incrivelmente maior de implementações e correções no código, sendo elas:
   - Utilização do 'Thinking Mode: High' para o reasoning dos modelos, e minimal para a formatação da resposta final; 
   - Por consequência da maior capacidade de raciocínio, padronização de uma formatação da resposta final, permitindo uma correção automática feita pelo próprio código; 
@@ -11,7 +11,7 @@
 - Em seguida, foi implementada a possibilidade de uma execução paralela para os problemas, com até 4 workers simultâneos diferentes usando API individuais, evitando o estouro de tokens máximo. Ainda não foi testado com calma a sua funcionalidade.
 - Por fim, deixamos o PC ligado durante a noite para realizar um batch de teste com todas as tasks da pasta de "training".
 
-# Dia 21/08
+# Dia 23/08
 - Continuamos rodando as tasks, e decidimos reexecutar todas as que deram algum erro da API (em especial, por estouro de tokens) e as tasks que deram "INCORRECT", mas que no reasoning tinha "Insufficient Data" (tasks que teria possivelmente dado algum erro relacionado à API, e não ao pensamento do modelo).
 - A partir das tasks em que o modelo atingiu uma resposta "CORRECT", criamos novas tasks em que ambos o input e o output foram rotacionados em 2D.
 - Verificamos duas das tasks rotacionadas, escolhidas aleatoriamente, junto do Gemini Pro, e concluímos que a transformação de ROTAÇÃO foi realizada com sucesso pelo programa criado anteriormente.
