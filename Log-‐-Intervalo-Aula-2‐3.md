@@ -9,4 +9,10 @@
 - Mais tarde, ainda com o Antigravity e seguindo uma lógica parecida com a dos vencedores do ARC-Prize para geração de novos problemas (usando transformações em 2D) foi desenvolvida uma função capaz de gerar novas tasks (cuja funcionalidade está descrita no README).
 - Ainda é necessária a realização de mais testes sobre esses novos códigos gerados, mas, no momento, parecem estar de acordo.
 - Em seguida, foi implementada a possibilidade de uma execução paralela para os problemas, com até 4 workers simultâneos diferentes usando API individuais, evitando o estouro de tokens máximo. Ainda não foi testado com calma a sua funcionalidade.
-- Por fim, deixei o PC ligado durante a noite para realizar um batch de teste com todas as tasks da pasta de "training".
+- Por fim, deixamos o PC ligado durante a noite para realizar um batch de teste com todas as tasks da pasta de "training".
+
+# Dia 21/08
+- Continuamos rodando as tasks, e decidimos reexecutar todas as que deram algum erro da API (em especial, por estouro de tokens) e as tasks que deram "INCORRECT", mas que no reasoning tinha "Insufficient Data" (tasks que teria possivelmente dado algum erro relacionado à API, e não ao pensamento do modelo);
+- A partir das tasks em que o modelo atingiu uma resposta "CORRECT", criamos novas tasks em que ambos o input e o output foram rotacionados em 2D;
+- Verificamos duas das tasks rotacionadas, escolhidas aleatoriamente, junto do Gemini Pro, e concluímos que a transformação de ROTAÇÃO foi realizada com sucesso pelo programa criado anteriormente;
+- Por fim, deixamos o PC ligado durante a noite para realizar outro batch de teste, agora com todas as tasks da pasta de "New Tasks/Rotated" (tasks que o Gemma acertou, e que foram rotacionadas em 90°).
