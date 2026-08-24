@@ -16,3 +16,6 @@
 - A partir das tasks em que o modelo atingiu uma resposta "CORRECT", criamos novas tasks em que ambos o input e o output foram rotacionados em 2D.
 - Verificamos duas das tasks rotacionadas, escolhidas aleatoriamente, junto do Gemini Pro, e concluímos que a transformação de ROTAÇÃO foi realizada com sucesso pelo programa criado anteriormente.
 - Por fim, deixamos o PC ligado durante a noite para realizar outro batch de teste, agora com todas as tasks da pasta de "New Tasks/Rotated" (tasks que o Gemma acertou, e que foram rotacionadas em 90°).
+
+# Dia 23/08
+- Continuamos rodando as tasks rotacionadas, e decidimos reexecutar todas as que deram algum erro da API (em especial, por estouro de tokens) e as tasks que deram "INCORRECT", mas que no reasoning tinha "Insufficient Data" (tasks que teria possivelmente dado algum erro relacionado à API, e não ao pensamento do modelo), até que elas adquirissem um resultado final "INCORRECT" ou "CORRECT", sem "erros" (referentes a API).
