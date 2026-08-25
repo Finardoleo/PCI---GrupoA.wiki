@@ -19,3 +19,6 @@
 
 # Dia 23/08
 - Continuamos rodando as tasks rotacionadas, e decidimos reexecutar todas as que deram algum erro da API (em especial, por estouro de tokens) e as tasks que deram "INCORRECT", mas que no reasoning tinha "Insufficient Data" (tasks que teria possivelmente dado algum erro relacionado à API, e não ao pensamento do modelo), até que elas adquirissem um resultado final "INCORRECT" ou "CORRECT", sem "erros" (referentes a API).
+
+# Dia 23/08
+- Terminamos de rodar as tasks rotacionadas, então começamos a rodar as novas tasks criadas com "reflexão"/"espelhamento" tanto no input quanto no output, novamente a partir das que o Gemma tinha inicialmente acertado.
