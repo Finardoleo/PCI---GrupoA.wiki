@@ -22,3 +22,6 @@
 
 # Dia 24/08
 - Terminamos de rodar as tasks rotacionadas, então começamos a rodar as novas tasks criadas com "reflexão"/"espelhamento" tanto no input quanto no output, novamente a partir das que o Gemma tinha inicialmente acertado.
+
+# Dia 25/08
+- Terminamos de rodar as tasks com "reflexão"/"espelhamento", então começamos a rodar as novas tasks criadas a partir de transformações mistas (cor, reflexão e/ou rotação) - podendo ser diferentes entre o input e o output, novamente a partir das que o Gemma tinha inicialmente acertado.
