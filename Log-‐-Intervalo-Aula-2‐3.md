@@ -26,10 +26,12 @@
 # Dia 25/08
 - Terminamos de rodar as tasks com "reflexão"/"espelhamento", então começamos a rodar as novas tasks criadas a partir de transformações mistas (cor, reflexão e/ou rotação) - podendo ser diferentes entre o input e o output, novamente a partir das que o Gemma tinha inicialmente acertado.
 
+# Dia 26/08
+- Mantivemos as tasks de "Merged" rodando, que ainda não haviam acabado.
+
 # Dia 27/08
-- Durante a última aulas duas alternativas foram levantadas no grupo para regular o output.
-- 1 alternativa: utilizar uma segunda IA para formatar a resposta;
-- 2 alternativa: alterar o prompt usado ;
-- Os modelos ao invés de enviar somente respostas formatadas enviam explicações, verificavam as próprias respostas, et cetera.
-- Output dos modelos era livre, sem estruturas claras.
-- Solução utilizada foi a primeira, gerando um output em um formato restrico no jason.
+- Durante a última aula, duas alternativas foram levantadas no grupo para regular o output:
+  - Utilizar uma segunda IA para formatar a resposta;
+  - Alterar o prompt usado, tentando ajudar o modelo de alguma maneira;
+- Os modelos, ao invés de enviar somente respostas formatadas, enviavam explicações, verificavam as próprias respostas e poluíam a resposta final. Assim, o output dos modelos acabava sendo livre, sem estruturas claras.
+- Contudo, ao utilizar o modo High Thinking do Gemma, ele foi capaz de acertar a formatação em xml da resposta do grid (<prediction>) e da explicação (<reasoning>).
