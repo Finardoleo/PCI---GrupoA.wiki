@@ -30,8 +30,10 @@
 - Mantivemos as tasks de "Merged" rodando, que ainda não haviam acabado.
 
 # Dia 27/08
+- Terminamos de rodar as tasks de "Merged" e, então, geramos conclusões e slides, além de gráficos, sobre os dados adquiridos nos resultados, para apresentar durante o Checkpoint da aula do dia seguinte.
+## Nota
 - Durante a última aula, duas alternativas foram levantadas no grupo para regular o output:
   - Utilizar uma segunda IA para formatar a resposta;
   - Alterar o prompt usado, tentando ajudar o modelo de alguma maneira;
 - Os modelos, ao invés de enviar somente respostas formatadas, enviavam explicações, verificavam as próprias respostas e poluíam a resposta final. Assim, o output dos modelos acabava sendo livre, sem estruturas claras.
-- Contudo, ao utilizar o modo High Thinking do Gemma, ele foi capaz de acertar a formatação em xml da resposta do grid (<prediction>) e da explicação (<reasoning>).
+- Contudo, ao utilizar o modo High Thinking do Gemma, ele foi capaz de acertar a formatação em xml da resposta do grid (prediction) e da explicação (reasoning).
