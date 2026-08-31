@@ -1,2 +1,17 @@
 # Dia 28/08
-- A
+- Corrigimos as tasks de Rotação e Reflexão criadas com alguma pequena diferença entre o Input e Output para que a mudança seja exatamente a mesma.
+- Deixamos elas rodando durante a noite.
+
+# Dia 29/08
+- Terminamos de rodar as tasks anteriormente mencionadas. 
+- Criamos as tasks de Permutação de Cor, apenas, e deixamos elas rodando.
+
+# Dia 30/08
+- As tasks de Permutação de Cor terminaram de rodar para o Gemma.
+- Começamos o processo todo para o Gemini 3.5 Flash, iniciando por deixar todas as tasks normais de treinamento rodando.
+- Depois, criamos as novas tasks de Rotação, Reflexão e Permutação (individuais), e rodamos todas elas.
+- Criamos as tasks de Merged, mas ainda não as rodamos porque atingimos o limite de requisições para o dia.
+
+
+
+
