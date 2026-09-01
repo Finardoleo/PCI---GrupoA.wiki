@@ -12,6 +12,6 @@
 - Depois, criamos as novas tasks de Rotação, Reflexão e Permutação (individuais), e rodamos todas elas.
 - Criamos as tasks de Merged, mas ainda não as rodamos porque atingimos o limite de requisições para o dia.
 
-
-
+# Dia 31/08
+- Deixamos as tasks de Merged rodando, após as requisição da API retornarem ao normal.
 
