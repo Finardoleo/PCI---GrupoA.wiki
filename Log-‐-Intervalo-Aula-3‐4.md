@@ -8,10 +8,12 @@
 
 # Dia 30/08
 - As tasks de Permutação de Cor terminaram de rodar para o Gemma.
-- Começamos o processo todo para o Gemini 3.5 Flash, iniciando por deixar todas as tasks normais de treinamento rodando.
+- Começamos o processo todo para o Gemini 3.5 Flash Lite, iniciando por deixar todas as tasks normais de treinamento rodando.
 - Depois, criamos as novas tasks de Rotação, Reflexão e Permutação (individuais), e rodamos todas elas.
 - Criamos as tasks de Merged, mas ainda não as rodamos porque atingimos o limite de requisições para o dia.
 
 # Dia 31/08
 - Deixamos as tasks de Merged rodando, após as requisição da API retornarem ao normal.
 
+# Dia 01/09
+- Terminamos de rodar todas as tasks de Merged para o Gemini 3.5 Flash Lite, e arrumamos os gráficos para considerarem somente as tasks que deram correto nos seus cálculos de tempo e tokens médio gasto.
