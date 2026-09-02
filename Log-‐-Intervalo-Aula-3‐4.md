@@ -17,3 +17,5 @@
 
 # Dia 01/09
 - Terminamos de rodar todas as tasks de Merged para o Gemini 3.5 Flash Lite, e arrumamos os gráficos para considerarem somente as tasks que deram correto nos seus cálculos de tempo e tokens médio gasto.
+- Criamos um esboço inicial para a apresentação de slides final/do próximo checkpoint, mas ainda há correções a serem feitas.
+- Criamos um esboço inicial do artigo do Overleaf, mas ainda não foi cuidadosamente verificado e corrigido.
