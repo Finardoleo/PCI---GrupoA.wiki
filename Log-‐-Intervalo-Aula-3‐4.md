@@ -24,4 +24,5 @@
 - Corrigimos alguns detalhes da apresentação de slides, mas ainda não está pronta.
 
 # Dia 03/09
-- T.
+- Terminamos de corrigir a apresentação dos slides, deixando ela mais polida e levando em conta as observações feitas pelos professores na semana anterior.
+- Terminamos de fazer e corrigir o (protótipo do) artigo final, para apresentarmos no checkpoint e termos uma avaliação prévia de sua qualidade.
