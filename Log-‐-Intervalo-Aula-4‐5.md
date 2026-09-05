@@ -1,0 +1,2 @@
+# Dia 04/09
+- Deixamos os testes das 400 tasks de training rodando novamente para cada modelo, para verificar se a proporção de acerto ainda continua a mesma, ou se existe um fator de "sorte" para a resolução de tasks pelos modelos.
