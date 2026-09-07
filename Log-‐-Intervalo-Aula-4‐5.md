@@ -11,3 +11,6 @@
 
 # Dia 06/09
 - Continuamos rodando as tasks novas geradas pelas que os modelos erraram. O processo demora bastante porque algumas das chaves de API começaram a falhar bastante.
+
+# Dia 07/09
+- Ainda passamos o dia rodando as tasks anteriormente mencionadas. Como as chaves de API estão falhando bastante, o processo está bem lento. Talvez quando chegar a vez do Gemini, isso possa ser feito mais rapidamente.
