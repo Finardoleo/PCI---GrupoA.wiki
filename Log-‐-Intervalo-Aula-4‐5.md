@@ -7,4 +7,7 @@
 - Voltamos a utilizar a IA para fazer os slides, focando em tornar o texto o mais resumido e bem estruturado o possível. Tentamos ao máximo corrigir os slides e deixá-los como os professores sugeriram, apesar de termos dificuldade em resumir o conteúdo. Esperamos ter conseguido, por agora.
 - Tentamos criar 50 novas tasks com um gerador online (github), mas tivemos problemas com a API - parece que só funciona direito se for da OpenAI, ou, pelo menos, só a nossa não deu certo no momento mesmo. Enfim, isso leva tempo e não parece estar adaptado para poder salvar o que deu certo caso tenha dado erro, porque não salvou nada do que teoricamente foi gerado enquanto rodava, então abandonamos essa ideia, pelo menos por enquanto.
 - Corrigimos os cálculos de tempo e de token comparativos entre os modelos para considerarem apenas as tasks com intersecção de acerto, isto é, que ambos modelos acertaram.
-- Geramos as novas tasks a partir das transformações de tasks que os modelos erraram, com o intuito de verificar se eles ainda mantém uma proporção igual, ou se ela decai, para concluir se eles realmente erram as tasks que tinham dado como incorretas, ou se os erros são apenas decorrentes de fatores de sorte ou ruídos.
+- Geramos as novas tasks a partir das transformações de tasks que os modelos erraram, com o intuito de verificar se eles ainda mantém uma proporção igual, ou se ela decai, para concluir se eles realmente erram as tasks que tinham dado como incorretas, ou se os erros são apenas decorrentes de fatores de sorte ou ruídos. Deixamos os testes rodando.
+
+# Dia 06/09
+- Continuamos rodando as tasks novas geradas pelas que os modelos erraram. O processo demora bastante porque algumas das chaves de API começaram a falhar bastante.
