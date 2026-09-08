@@ -14,3 +14,5 @@
 
 # Dia 07/09
 - Ainda passamos o dia rodando as tasks anteriormente mencionadas. Como as chaves de API estão falhando bastante, o processo está bem lento. Talvez quando chegar a vez do Gemini, isso possa ser feito mais rapidamente.
+- Enquanto as tasks rodam, corrigimos o Artigo, além da apresentação de slides, para tentar ao máximo seguir as críticas e observações feitas pelos professores. Caso não consigamos terminar de rodar as últimas tasks que estamos tentando, vamos apenas desistir de adicionar esse último ponto no trabalho e usaremos o que já temos agora.
+- Devido a muitos erros com as chaves de API, vamos deixar para continuar rodando as tasks amanhã (e não durante a noite), já que elas só estavam retornando erros (de API).
