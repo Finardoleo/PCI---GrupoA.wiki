@@ -3,5 +3,5 @@ Essa Wiki atua como um diário de logs do progresso e feitos de cada participant
 
 # Membros
 * Gabriel Pieruccini Knopp - 00594975
-* Leonardo
+* Leonardo Greco Fin - 00595687
 * Luis
