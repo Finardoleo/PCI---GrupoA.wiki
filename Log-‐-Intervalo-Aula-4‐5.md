@@ -26,3 +26,4 @@
 
 # Dia 09/09 e 10/09
 - Últimos testes sendo rodados, talvez não fiquem prontos a tempo
+- Últumos ajustes e divisão da apresentação
