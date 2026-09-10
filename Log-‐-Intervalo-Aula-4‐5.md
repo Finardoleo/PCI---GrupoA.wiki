@@ -21,4 +21,5 @@
 - As chaves ainda seguiram dando erro de API. Esse foi outro dia que acabamos não conseguindo rodar nenhuma task.
 
 # Dia 09/09
+- Acredito que minhas chaves voltaram ao normal, então retomamos com os testes das tasks.
 - Os outros membros do grupo agora começaram a rodar as tasks com outras chaves de API pra tentar rodar os testes que ainda faltavam.
