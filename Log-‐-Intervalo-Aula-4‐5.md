@@ -23,3 +23,6 @@
 # Dia 09/09
 - Acredito que minhas chaves voltaram ao normal, então retomamos com os testes das tasks.
 - Os outros membros do grupo agora começaram a rodar as tasks com outras chaves de API pra tentar rodar os testes que ainda faltavam.
+
+# Dia 09/09 e 10/09
+- Últimos testes sendo rodados, talvez não fiquem prontos a tempo
