@@ -24,6 +24,6 @@
 - Acredito que minhas chaves voltaram ao normal, então retomamos com os testes das tasks.
 - Os outros membros do grupo agora começaram a rodar as tasks com outras chaves de API pra tentar rodar os testes que ainda faltavam.
 
-# Dia 09/09 e 10/09
-- Últimos testes sendo rodados, talvez não fiquem prontos a tempo
-- Últumos ajustes e divisão da apresentação
+# Dia 10/09
+- Por falta de tempo devido aos inúmeros erros com a API, descartamos os últimos testes (transformações para as tasks do dataset de treinamento que o modelo inicialmente errou) que faltavam, então não incorporamos na apresentação.
+- Fizemos os últimos ajustes necessários e dividimos os slides da apresentação.
